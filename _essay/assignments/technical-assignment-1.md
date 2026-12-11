@@ -3,11 +3,7 @@ title: Technical Assignment 1
 order: 8
 part: Assignments
 ---
-image_thumb
-/objects/cbcollection.png
-
-image_small
-/objects/cbcollection.png
+![CB Collection](_essay/assignments/cbcollectionimg.png)
 
 
 **Description of CB Collection**
