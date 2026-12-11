@@ -4,7 +4,8 @@ order: 8
 part: Assignments
 ---
 
-*See [ta1collectionbuilder](ta1collectionbuilder.csv)*
+{% include essay/feature/image-gallery.html
+   objectid="cbcollectionimg" %}
 
 **Description of CB Collection**
 
