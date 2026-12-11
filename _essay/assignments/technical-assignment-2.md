@@ -4,4 +4,4 @@ order: 9
 part: Assignments
 ---
 
-<iframe src="https://uploads.knightlab.com/storymapjs/1253a31f24ef3e02cdd2106f93327826/intro-to-digital-humanities-cb-essay-story-map/index.html" frameborder="0" width="100%" height="700"></iframe>
+file:///C:/Users/Work/AppData/Local/Temp/fc6d4dc9-786e-4d4b-8194-2d89f859e229_storymap-intro-to-digital-humanities-cb-essay-story-map.zip.229/published.json
