@@ -3,6 +3,7 @@ title: Class Handout
 order: 1
 part: Assignments
 ---
+
 Partnership Assignment: Barriane Franks and Sixuan Zhang
 9.29.26
 
