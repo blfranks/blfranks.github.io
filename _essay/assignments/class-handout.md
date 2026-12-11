@@ -5,7 +5,7 @@ part: Assignments
 ---
 Partnership Assignment: Barriane Franks and Sixuan Zhang
 9.29.26
----
+
  Digital Humanities 7008: Choosing a Web Hosting Platform
 Vocabulary:
 
