@@ -3,9 +3,12 @@ title: Technical Assignment 1
 order: 8
 part: Assignments
 ---
+image_thumb
+/objects/cbcollection.png
 
-{% include essay/feature/image-gallery.html
-   objectid="cbcollectionimg" %}
+image_small
+/objects/cbcollection.png
+
 
 **Description of CB Collection**
 
