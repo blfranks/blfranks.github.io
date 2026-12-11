@@ -20,32 +20,31 @@ Types of Web Hosting Platforms:
 
 Shared Hosting
 A service which hosts several websites on a single server
-__
+
 Best for: small sites or blogs
 
 Cloud Hosting
 A multi-server hosting service (website is hosted across network of servers)
-__
+
 Best for: Online Stores
 
 Reseller Hosting
 Customer purchases and owns excessive server space and rents out the remainder
-__
 Best for: those in business of/or wanting to rent unused server space
 
 Managed Hosting
 The provider handles servers and technical processes while customer only handles site update
-__
+
 Best for: hands off approach
 
 VPS Hosting
 Increased server access and space w/ ability to install custom software
-__
+
 Best for: small businesses
 
 Dedicated Hosting
 Website has an entire server exclusively dedicated to it and customer has full control of its settings and software
-__
+
 Best for: High Traffic websites
 
 Web Hosting Services + Resources:
