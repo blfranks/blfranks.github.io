@@ -4,7 +4,7 @@ order: 8
 part: Assignments
 ---
 
-*See [GH_SHEETS_CollectionBuilder_demo-metadata](https://blfranks.github.io/essay/technical-assignment-1.html)*
+*See [ta1collectionbuilder](ta1collectionbuilder.csv)*
 
 **Description of CB Collection**
 
